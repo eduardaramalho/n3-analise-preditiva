@@ -53,8 +53,8 @@
   "motivo": "Primeiro ciclo sem modelo vigente. F1 0.9262 >= mínimo 0.85: promovido.",
   "promovido_em": "2026-11-22T20:33:51+00:00",
   "ultima_decisao": {
-    "cycle_id": "20261128T173445Z",
-    "avaliado_em": "2026-11-28T17:35:25+00:00",
+    "cycle_id": "20261129T175328Z",
+    "avaliado_em": "2026-11-29T17:54:09+00:00",
     "promover": false,
     "decisao": "mantido_vigente",
     "motivo": "Ganho de F1 -0.0025 sobre o vigente (0.9280) é menor que o limiar 0.005: vigente mantido.",
@@ -67,7 +67,7 @@
     "vencedor": "modelo_a",
     "algoritmo_vencedor": "RandomForestClassifier",
     "desafiante": {
-      "run_id": "0cf05f27e1d743b29d28a95d7fbedc1f",
+      "run_id": "0c9f122decba4614b39981ae086e39c6",
       "algoritmo": "RandomForestClassifier",
       "nome_modelo": "modelo_a"
     }
@@ -111,6 +111,12 @@
     },
     {
       "cycle_id": "20261128T173445Z",
+      "decisao": "mantido_vigente",
+      "motivo": "Ganho de F1 -0.0025 sobre o vigente (0.9280) é menor que o limiar 0.005: vigente mantido.",
+      "run_id_vigente_apos": "d1b5542f1d94460cae2357e32f037ccf"
+    },
+    {
+      "cycle_id": "20261129T175328Z",
       "decisao": "mantido_vigente",
       "motivo": "Ganho de F1 -0.0025 sobre o vigente (0.9280) é menor que o limiar 0.005: vigente mantido.",
       "run_id_vigente_apos": "d1b5542f1d94460cae2357e32f037ccf"
