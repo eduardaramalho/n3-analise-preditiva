@@ -1,0 +1,7 @@
+github.event_name: schedule
+cycle_id: 20261203T113755Z
+workflow_run_id: 47097676323
+workflow_run_url: https://github.com/eduardaramalho/n3-analise-preditiva/actions/runs/47097676323
+commit: 8831a3601573b0dd4226758ebcdbd9eef2997306
+inicio_utc: 2026-12-03T11:37:56Z
+fim_utc: 2026-12-03T11:38:33Z
