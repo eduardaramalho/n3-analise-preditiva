@@ -1,5 +1,5 @@
 {
-  "cycle_id": "20261206T175400Z",
+  "cycle_id": "20261207T225346Z",
   "data_version": "lotes-01+02_h0ce6906487cc",
   "lotes_ciclo": [
     "lote_01",
@@ -16,7 +16,7 @@
     "03_competicao_promocao": "concluido",
     "04_previsoes": "concluido"
   },
-  "run_id_votacao": "341f882a0a9843b092d5104489121d19",
+  "run_id_votacao": "e774c8633ca8421684e79939971d2b9d",
   "features_eleitas": [
     "word_freq_hp",
     "word_freq_george",
@@ -40,11 +40,11 @@
     "word_freq_addresses"
   ],
   "run_ids_modelos": {
-    "modelo_a": "600f9858c9cc4574ab9baf9054edc2b1",
-    "modelo_b": "de29113a9d69432f8707bf9123f77305"
+    "modelo_a": "7467dcf072e94ed79561379b30299e0a",
+    "modelo_b": "43717caa449b44fea8a0377eb52eb7e2"
   },
-  "run_id_reavaliacao_vigente": "20f4c102a7ba420bb93e3c1a5953c31e",
-  "run_id_decisao": "d20e8952dbc24fb3a28e14844ced26f9",
+  "run_id_reavaliacao_vigente": "5863929ac1634fdaa14dc3e699259fb3",
+  "run_id_decisao": "8c7120acc28e4795b1c0e8022b23fbf1",
   "vencedor": "modelo_a",
   "decisao": {
     "promover": false,
@@ -59,5 +59,5 @@
     "vencedor": "modelo_a",
     "algoritmo_vencedor": "RandomForestClassifier"
   },
-  "run_id_previsoes": "c9d64721e4274d7983f18d9e1d18338f"
+  "run_id_previsoes": "c4a74b4a708e4d67b96d34910d695eb8"
 }
