@@ -165,6 +165,12 @@
       "lote_novo": null,
       "data_version": "lotes-01+02_h0ce6906487cc",
       "confirmado_em": "2026-12-19T15:01:03+00:00"
+    },
+    {
+      "cycle_id": "20261220T151617Z",
+      "lote_novo": null,
+      "data_version": "lotes-01+02_h0ce6906487cc",
+      "confirmado_em": "2026-12-20T15:17:09+00:00"
     }
   ]
 }
